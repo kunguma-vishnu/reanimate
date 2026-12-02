@@ -1,0 +1,8 @@
+renders/
+frames/
+*.mp4
+*.mov
+node_modules/
+.hyperframes/
+__pycache__/
+.DS_Store
